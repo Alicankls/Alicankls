@@ -1,101 +1,36 @@
-# 👋 Hi, I'm Alican Keleş
+# Alican Keleş
 
-🎓 Computer Engineering Graduate – Necmettin Erbakan University  
-💻 Interested in Software Development, Business Analysis & IT Infrastructure  
-📍 Tekirdağ / Çorlu, Turkey  
+Bilgisayar Mühendisliği son sınıf öğrencisi, Necmettin Erbakan Üniversitesi. Çorlu, Tekirdağ.
 
----
+Web ve yazılım geliştirme üzerine çalışıyorum. Beal Studio'da diğer işletmeler için web tasarım, e-ticaret, QR menü, admin panel ve CRM/ERP sistemleri geliştirdik.
 
-## 🚀 About Me
+## Teknolojiler
 
-I am a Computer Engineer with hands-on experience in business analysis, software development, and IT infrastructure management.  
+- Diller: TypeScript, JavaScript, Java, C#, Python, SQL
+- Web ve mobil: Next.js, Node.js, WordPress, Flutter, HTML, CSS
+- Veritabanı ve altyapı: SQL, MongoDB, Supabase, Vercel
+- Yapay zeka: Generative AI, geliştirme sürecinde yapay zeka araçları
 
-During my internships at **VakıfBank Head Office (IFM)** and **Marmara Cam Sanayi**, I gained practical experience in:
+## Projeler
 
-- Business process analysis & documentation  
-- SQL-based reporting and database querying  
-- IT infrastructure & network management  
-- Server configuration and system maintenance  
-- Technical documentation and user support  
+- [aydin-doner-qr-menu](https://github.com/Alicankls/aydin-doner-qr-menu): QR menü sistemi (TypeScript)
+- [egem-bufe-restaurant](https://github.com/Alicankls/egem-bufe-restaurant): Restoran web sitesi (TypeScript)
+- [egemenyapi-website](https://github.com/Alicankls/egemenyapi-website): Kurumsal web sitesi (TypeScript)
+- Akıllı Tarımsal Sulama Sistemi: Sensör verisine göre çalışan otomatik sulama prototipi
 
-I am particularly interested in **Artificial Intelligence, Data Analysis, and Web/Mobile Application Development**.
+## Deneyim
 
----
+- **Beal Studio**, Kurucu Ortak ve Yazılım Geliştirici (Ağustos 2026 - Devam ediyor)
+- **VakıfBank Genel Müdürlük, Bilgi İşlem Merkezi**, Yazılım Geliştirme Stajyeri (Temmuz - Ağustos 2026): Tahsilat-ödeme sistemi ve fatura ödeme otomasyonu projeleri
+- **Marmara Cam Sanayi A.Ş.**, Stajyer Mühendis (Temmuz - Ağustos 2024): Donanım/yazılım destek, temel sistem yönetimi, kullanıcı desteği
 
-## 🛠 Technical Skills
+## Sertifikalar
 
-### 💻 Programming
-- Java  
-- Python  
-- SQL  
+- Career Essentials in Generative AI, Microsoft ve LinkedIn Learning (2026)
+- AI Fluency for Students, Anthropic (2026)
 
-### 🌐 Web & Mobile
-- HTML  
-- CSS  
-- JavaScript  
-- Mobile Application Development  
+## İletişim
 
-### 🗄 Database
-- SQL Querying  
-- Database Management  
-
-### 🖥 IT Infrastructure
-- Network Management  
-- Server Configuration  
-- Hardware Support  
-
-### 🤖 AI & Machine Learning
-- Generative AI  
-- Fundamental Machine Learning Algorithms  
-
----
-
-## 💼 Internship Experience
-
-### 🏦 VakıfBank – IT Department (Head Office, IFM)
-*July 2024 – August 2024 | Istanbul*
-
-- Analyzed and documented banking business processes  
-- Performed SQL-based reporting and data extraction  
-- Gathered business requirements and coordinated with technical teams  
-- Prepared analytical reports for process improvement  
-- Conducted Excel-based data analysis  
-
-### 🏭 Marmara Cam Sanayi – IT Department
-*July 2024 – August 2024 | Tekirdağ*
-
-- Supported corporate IT infrastructure management  
-- Assisted in network configuration and server maintenance  
-- Contributed to system performance monitoring and security processes  
-- Provided technical documentation and user support  
-
----
-
-## 📌 Projects
-
-### 🌱 Smart Agricultural Irrigation System (IoT Prototype)
-- Developed a sensor-based autonomous irrigation system  
-- Designed an algorithm that optimizes irrigation based on soil moisture  
-
-### 📱 Mobile Application Development
-- Designed and developed a mobile application  
-
-### 🌍 Corporate Website Development
-- Developed responsive and SEO-friendly corporate websites  
-
----
-
-## 📜 Certifications
-
-- 🎓 Career Essentials in Generative AI – Microsoft & LinkedIn (2026)
-
----
-
-## 📫 Contact Me
-
-📧 Email: alicankls02@gmail.com  
-🔗 LinkedIn: https://linkedin.com/in/alican-keleş-9955aa310  
-
----
-
-⭐️ Always open to collaboration and new opportunities.
+- E-posta: alicankls02@gmail.com
+- LinkedIn: https://linkedin.com/in/alican-keles
+- Web: https://bealstudio.com
