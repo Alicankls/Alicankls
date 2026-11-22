@@ -1,8 +1,11 @@
 # Alican Keleş
 
-Bilgisayar Mühendisliği son sınıf öğrencisi, Necmettin Erbakan Üniversitesi. Çorlu, Tekirdağ.
-
-Web ve yazılım geliştirme üzerine çalışıyorum. Beal Studio'da diğer işletmeler için web tasarım, e-ticaret, QR menü, admin panel ve CRM/ERP sistemleri geliştirdik.
+Bilgisayar Mühendisliği son sınıf öğrencisi ve Beal Studio’nun kurucu
+ortağıyım. Büyük firmalar dahil birçok işletme için web sitesi, e-ticaret,
+QR menü ve özel yazılım projelerini fikirden yayına tek elden teslim
+ettik. VakıfBank Bilgi İşlem’de ödeme sistemleri projelerinde çalışarak
+kurumsal ölçekte deneyim kazandım. Aldığım her işi sahiplenir, sonuç
+almadan bırakmam; çalışır, çabalar, üretirim.
 
 ## Teknolojiler
 
