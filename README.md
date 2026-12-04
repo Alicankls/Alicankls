@@ -23,7 +23,7 @@ almadan bırakmam; çalışır, çabalar, üretirim.
 
 ## Deneyim
 
-- **Beal Studio**, Kurucu Ortak ve Yazılım Geliştirici (Ağustos 2026 - Devam ediyor)
+- **Beal Studio**, Kurucu Ortak ve Yazılım Geliştirici (Haziran 2026 - Devam ediyor)
 - **VakıfBank Genel Müdürlük, Bilgi İşlem Merkezi**, Yazılım Geliştirme Stajyeri (Temmuz - Ağustos 2026): Tahsilat-ödeme sistemi ve fatura ödeme otomasyonu projeleri
 - **Marmara Cam Sanayi A.Ş.**, Stajyer Mühendis (Temmuz - Ağustos 2024): Donanım/yazılım destek, temel sistem yönetimi, kullanıcı desteği
 
